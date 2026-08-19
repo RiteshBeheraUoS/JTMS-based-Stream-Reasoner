@@ -7,8 +7,8 @@ from rdflib import Graph
 from concurrent.futures import ThreadPoolExecutor
 
 from reasoning_rules.std_rules.std_rules import CORE_RULES, AXIOMATIC_RULES
-from datasets.history import History
-from datasets.core import InputFact, InferredFact, Antecedent, Justification
+from dataset_utils.history import History
+from dataset_utils.core import InputFact, InferredFact, Antecedent, Justification
 
 class JTMS:
     """
@@ -260,7 +260,7 @@ class JTMS:
 
                     for item in results:
                         if item is None:
-                            print(f"ERROR: Rule returned None: {rule_name}")
+                            # print(f"ERROR: Rule returned None: {rule_name}")
                             # print("Results:", results)
                             continue
 

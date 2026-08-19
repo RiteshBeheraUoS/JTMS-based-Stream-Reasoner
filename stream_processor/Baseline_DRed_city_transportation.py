@@ -8,7 +8,7 @@ from typing import Iterable
 
 from reasoning_model.DRed import BaselineReasoner
 from reasoning_rules.custom_rules.city_transportation_rules import STREAM_RULES, STATIC_RULES
-from datasets.core import StreamEvent
+from dataset_utils.core import StreamEvent
 
 EX = Namespace("http://example.org/transit#")
 # Resolve input files relative to the project root, not the caller's directory.
@@ -17,7 +17,7 @@ DEFAULT_STATIC = ROOT / "city_transit_dataset_ABox.ttl"
 DEFAULT_STREAM = ROOT / "city_transit_dataset_TBox.ttl"
 DEFAULT_QUERY = ROOT / "sparql.rq"
 
-class TransitStreamReasoner:
+class BaselineTransitStreamReasoner:
     def __init__(self, window: timedelta, include_core: bool = True, include_axiomatic: bool = True,
                  static_path = DEFAULT_STATIC, stream_path = DEFAULT_STREAM,
                  verbose: bool = False, history=None, max_workers: int | None = None):

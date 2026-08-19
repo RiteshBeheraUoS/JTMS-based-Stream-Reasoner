@@ -3,7 +3,7 @@ from rdflib import Graph
 from concurrent.futures import ThreadPoolExecutor
 
 from reasoning_rules.std_rules.std_rules import CORE_RULES, AXIOMATIC_RULES
-from datasets.baseline_history import BaselineHistory
+from dataset_utils.baseline_history import BaselineHistory
 
 
 
@@ -133,7 +133,7 @@ class BaselineReasoner:
 
                     for item in results:
                         if item is None:
-                            print(f"ERROR: Rule returned None: {rule_name}")
+                            # print(f"ERROR: Rule returned None: {rule_name}")
                             # print("Results:", results)
                             continue
 

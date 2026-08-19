@@ -8,7 +8,7 @@ from typing import Iterable
 
 from reasoning_model.JTMS import JTMS
 from reasoning_rules.custom_rules.city_transportation_rules import STREAM_RULES, STATIC_RULES
-from datasets.core import StreamEvent
+from dataset_utils.core import StreamEvent
 
 EX = Namespace("http://example.org/transit#")
 # Resolve input files relative to the project root, not the caller's directory.
@@ -26,8 +26,11 @@ class TransitStreamReasoner:
             raise ValueError("window must be positive")
         self.window = window
 
-        self.static_graph = Graph().parse(static_path, format='turtle')
-        self.stream_graph = Graph().parse(stream_path, format='turtle')
+        try:
+            self.static_graph = Graph().parse(static_path, format='turtle')
+            self.stream_graph = Graph().parse(stream_path, format='turtle')
+        except FileNotFoundError as exc:
+            raise FileNotFoundError(f"Could not find RDF/Turtle file: {exc.filename}") from exc
 
         self.jtms = JTMS(
             streaming_rules = STREAM_RULES,  static_rules = STATIC_RULES,
