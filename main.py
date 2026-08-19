@@ -26,8 +26,7 @@ def run_jtms_stream_reasoner(args, include_core, include_axiomatic):
     )
     reasoner.run(history)
 
-    with open(args.history_path, "wb") as f:
-        pkl.dump(history, f)
+    history.dump(args.history_path)
 
 def run_dred_stream_reasoner(args, include_core, include_axiomatic):
     history = BaselineHistory()
@@ -43,8 +42,7 @@ def run_dred_stream_reasoner(args, include_core, include_axiomatic):
     )
     reasoner.run(history)
 
-    with open(args.history_path, "wb") as f:
-        pkl.dump(history, f)
+    history.dump(args.history_path)
 
 def main() -> None:
     parser = argparse.ArgumentParser(description=__doc__)

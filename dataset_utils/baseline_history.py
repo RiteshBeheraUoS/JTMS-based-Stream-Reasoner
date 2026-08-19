@@ -2,11 +2,16 @@ from collections import Counter
 from dataclasses import dataclass, field
 from datetime import datetime
 from typing import Dict, List, Optional
-
+from pathlib import Path
+import pickle
 import pandas as pd
 import matplotlib.pyplot as plt
 
 
+from reasoning_rules.std_rules.std_rules import AXIOMATIC_RULES, CORE_RULES
+from reasoning_rules.custom_rules.city_transportation_rules import STATIC_RULES, STREAM_RULES
+
+RULE_LIST = [x[0] for x in [*AXIOMATIC_RULES, *CORE_RULES, *STATIC_RULES, *STREAM_RULES]]
 RULE_METRICS = ("calls", "fires", "derivations", "new_triples")
 _METRIC_LABELS = {
     "calls": "Calls",
@@ -14,6 +19,10 @@ _METRIC_LABELS = {
     "derivations": "Derivations",
     "new_triples": "New Triples",
 }
+DATA_COLUMNS = [
+        "IN-set Size",
+        "Base Facts",
+]
 
 @dataclass
 class HistoryEntry:
@@ -294,8 +303,15 @@ class BaselineHistory:
             print(f"{name:<20}{stats.get('calls', 0):>8}{stats.get('fires', 0):>8}"
                   f"{stats.get('derivations', 0):>14}{stats.get('new_triples', 0):>14}")
 
-    def plot(self):
-        """Plot history metrics against current time."""
+    def plot(self, columns=None, image_path: str | None = None):
+        """Plot selected history metrics against current time.
+
+            Parameters
+            ----------
+            columns : list[str], optional
+                Names of the metric columns to plot. If None, all default
+                metrics are plotted.
+            """
 
         df = self.to_dataframe()
 
@@ -306,33 +322,29 @@ class BaselineHistory:
             raise ValueError("No entries with current_time available to plot.")
 
         df = df.sort_values("Current Time")
+        if columns is None:
+            columns = DATA_COLUMNS
 
         plt.figure(figsize=(12, 6))
 
-        plt.plot(
-            df["Current Time"],
-            df["IN-set Size"],
-            marker="o",
-            label="IN-set Size"
-        )
-
-        plt.plot(
-            df["Current Time"],
-            df["Base Facts"],
-            marker="o",
-            label="Base Facts"
-        )
+        for column in columns:
+            if column not in DATA_COLUMNS:
+                print(f"column not found in the Stored data columns: {column}")
+                continue
+            plt.plot(df["Current Time"], df[column], marker=".", label=column)
 
         plt.xlabel("Current Time")
         plt.ylabel("Number of Facts")
-        plt.title("Baseline reasoner Statistics Over Time")
+        plt.title("Baseline Memory Statistics Over Time")
         plt.grid(True)
         plt.legend()
         plt.tight_layout()
+        if image_path is not None:
+            plt.savefig(image_path)
         plt.show()
 
-    def plot_rule_frequency(self, metric: str = "calls", cumulative: bool = False,
-                             top_n: int = 8, use_time: bool = True):
+    def plot_rule_frequency(self, metric: str = "calls", cumulative: bool = False, use_time: bool = True,
+                             rules: list[str] | None = None, image_path: str | None = None,):
         """
         Plot per-rule frequency over the course of the run, one line
         per rule (top_n busiest rules only, to keep it readable).
@@ -341,7 +353,9 @@ class BaselineHistory:
         cumulative : False (default) plots the per-loop delta -- rule
                      activity during each individual streaming step.
                      True plots the running total instead.
-        top_n      : only the top_n rules by total activity are plotted.
+        rules : list[str] | None, default=None
+                    Rule names to plot individually. If None or empty, aggregate the
+                    selected metric across all rules and plot one line.
         use_time   : plot against Current Time if any entries have it,
                      else fall back to Loop number.
         """
@@ -355,19 +369,64 @@ class BaselineHistory:
         col = f"{_METRIC_LABELS[metric]} ({'cumulative' if cumulative else 'this loop'})"
         x_col = "Current Time" if (use_time and df["Current Time"].notna().any()) else "Loop"
 
-        totals = df.groupby("Rule")[col].sum().sort_values(ascending=False)
-        top_rules = totals.head(top_n).index
+        if rules:
+            for rule in rules:
 
-        plt.figure(figsize=(12, 6))
-        for rule in top_rules:
-            sub = df[df["Rule"] == rule].sort_values(x_col)
-            plt.plot(sub[x_col], sub[col], marker=".", label=rule)
+                if rule not in RULE_LIST:
+                    print(f"Rule not found in the frequency data: {rule}")
+                    continue
+
+                sub = df[df["Rule"] == rule].sort_values(x_col)
+                plt.plot(sub[x_col], sub[col], marker=".", label=rule)
+            title = f"Rule {_METRIC_LABELS[metric]} over time"
+
+        else:
+            aggregated = (df.groupby(x_col, as_index=False)[col].sum().sort_values(x_col))
+
+            plt.plot(aggregated[x_col],aggregated[col],marker=".",label="All rules")
+
+            title = f"Aggregated rule {_METRIC_LABELS[metric]} over time"
 
         plt.xlabel(x_col)
         plt.ylabel(col)
-        mode = "cumulative" if cumulative else "per loop"
-        plt.title(f"Rule {_METRIC_LABELS[metric]} over time ({mode})")
+        plt.title(f"{title} "f"({'cumulative' if cumulative else 'per loop'})")
         plt.grid(True)
         plt.legend()
         plt.tight_layout()
+        if image_path is not None:
+            plt.savefig(image_path)
         plt.show()
+
+ # ------------------------------------------------------ persistence
+    def dump(self, path: str | Path) -> None:
+        """
+        Serialize this History instance to a pickle file.
+
+        Parameters
+        ----------
+        path : str or Path
+            File path to write the pickle to. If the file exists it will
+            be overwritten.
+        """
+        path = Path(path)
+        with path.open("wb") as f:
+            pickle.dump(self, f)
+
+    @classmethod
+    def read(cls, path: str | Path) -> "BaselineHistory":
+        """
+        Load a History instance from a pickle file.
+
+        Parameters
+        ----------
+        path : str or Path
+            File path to read the pickle from.
+
+        Returns
+        -------
+        History
+            The deserialized History object.
+        """
+        path = Path(path)
+        with path.open("rb") as f:
+            return pickle.load(f)

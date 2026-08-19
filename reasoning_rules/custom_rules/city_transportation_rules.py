@@ -319,11 +319,8 @@ def rule_transit_affected_by_jam(graph: Graph):
 
 STREAM_RULES = [
     # These rules are evaluated alongside the reusable JTMS core rules.
-    # ("transit-vehicle-stop", rule_transit_vehicle_stop),
-    # ("transit-live-jam", rule_transit_live_jam),
     ("transit-affected-by-jam", rule_transit_affected_by_jam),
     ("transit-active-vehicle", rule_transit_active_vehicle),
-    # ("transit-disability-supported", rule_transit_disability_supported),
 ]
 STATIC_RULES = [
     ("materialise-stop-connections-from-segments", materialise_stop_connections),
