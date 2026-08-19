@@ -52,6 +52,7 @@ def main() -> None:
     parser.add_argument("--stream-path", type=Path)
     parser.add_argument("--history-path", type=Path)
     parser.add_argument("--window-minutes", type=float, default=10)
+    parser.add_argument("--max-workers", type=int, default=8)
     parser.add_argument("--verbose", action="store_true")
     parser.add_argument("--include-std-rules", action="store_true")
     parser.add_argument("--run-jtms-engine", action="store_true")

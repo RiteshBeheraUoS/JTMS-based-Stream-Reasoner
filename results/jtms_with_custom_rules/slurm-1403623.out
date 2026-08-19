@@ -1,0 +1,1951 @@
+Running SLURM prolog script on ecsai04
+===============================================================================
+Job started on Wed Aug 19 17:13:48 BST 2026
+Job ID          : 1403623
+Job name        : custom_jtms.sh
+WorkDir         : /iridisfs/home/rkb1u25/JTMS-based-Stream-Reasoner
+Command         : ./custom_jtms.sh
+Partition       : ecsstudents_l4
+Num hosts       : 1
+Num cores       : 4
+Num of tasks    : 1
+Hosts allocated : ecsai04
+Job Output Follows ...
+===============================================================================
+=== Job started at Wed Aug 19 17:13:48 BST 2026 ===
+=== Checking script ===
+/home/rkb1u25/JTMS-based-Stream-Reasoner/main.py
+=== Checking datasets ===
+-rw-r--r-- 1 rkb1u25 fp 26K Aug 19 16:05 /home/rkb1u25/JTMS-based-Stream-Reasoner/city_transit_dataset_background.ttl
+-rw-r--r-- 1 rkb1u25 fp 435K Aug 19 16:05 /home/rkb1u25/JTMS-based-Stream-Reasoner/city_transit_dataset_stream.ttl
+Starting OCR pipeline...
+=========================Loading Static Background triples=========================
+static justifications     -> 330
+static inferred facts     -> 330
+total static input facts  -> 732
+total static triples      -> 1062
+
+=== Rule frequency (cumulative totals) ===
+                                      rule  calls  fires  derivations  new_triples
+materialise-stop-connections-from-segments      2      2          660          330
+=========================Stream Processing Begins=========================
+2026-06-29 07:00:03 <--> 2026-06-29 08:40:57
+
+======================================================================
+Loop 1
+Current Time : 2026-06-29 07:00:03
+Window Start : 2026-06-29 06:50:03
+Window expiry (2026-06-29 06:50:03)
+  Expired premises      : 0
+  Expired justifications: 0
+  Lost support          : 0
+No new events.
+Current IN-set size       : 1062
+Input facts               : 732
+Inferred facts            : 330
+Current justification size: 330
+
+=== Rule frequency (cumulative totals) ===
+                                      rule  calls  fires  derivations  new_triples
+materialise-stop-connections-from-segments      2      2          660          330
+
+======================================================================
+Loop 2
+Current Time : 2026-06-29 07:01:03
+Window Start : 2026-06-29 06:51:03
+Window expiry (2026-06-29 06:51:03)
+  Expired premises      : 0
+  Expired justifications: 0
+  Lost support          : 0
+Added 159 triples from 31 events.
+Current IN-set size       : 1311
+Input facts               : 891
+Inferred facts            : 420
+Current justification size: 420
+
+=== Rule frequency (cumulative totals) ===
+                   rule  calls  fires  derivations  new_triples
+ transit-active-vehicle      2      2          214          106
+transit-affected-by-jam      2      0            0            0
+
+======================================================================
+Loop 3
+Current Time : 2026-06-29 07:02:03
+Window Start : 2026-06-29 06:52:03
+Window expiry (2026-06-29 06:52:03)
+  Expired premises      : 0
+  Expired justifications: 0
+  Lost support          : 0
+Added 165 triples from 33 events.
+Current IN-set size       : 1553
+Input facts               : 1056
+Inferred facts            : 497
+Current justification size: 497
+
+=== Rule frequency (cumulative totals) ===
+                   rule  calls  fires  derivations  new_triples
+ transit-active-vehicle      2      2          368           77
+transit-affected-by-jam      2      0            0            0
+
+======================================================================
+Loop 4
+Current Time : 2026-06-29 07:03:03
+Window Start : 2026-06-29 06:53:03
+Window expiry (2026-06-29 06:53:03)
+  Expired premises      : 0
+  Expired justifications: 0
+  Lost support          : 0
+Added 80 triples from 16 events.
+Current IN-set size       : 1671
+Input facts               : 1136
+Inferred facts            : 535
+Current justification size: 535
+
+=== Rule frequency (cumulative totals) ===
+                   rule  calls  fires  derivations  new_triples
+ transit-active-vehicle      2      2          464           41
+transit-affected-by-jam      2      0            0            0
+
+======================================================================
+Loop 5
+Current Time : 2026-06-29 07:04:03
+Window Start : 2026-06-29 06:54:03
+Window expiry (2026-06-29 06:54:03)
+  Expired premises      : 0
+  Expired justifications: 0
+  Lost support          : 0
+Added 25 triples from 5 events.
+Current IN-set size       : 1696
+Input facts               : 1161
+Inferred facts            : 535
+Current justification size: 535
+
+=== Rule frequency (cumulative totals) ===
+                   rule  calls  fires  derivations  new_triples
+ transit-active-vehicle      1      1          242            0
+transit-affected-by-jam      1      0            0            0
+
+======================================================================
+Loop 6
+Current Time : 2026-06-29 07:05:03
+Window Start : 2026-06-29 06:55:03
+Window expiry (2026-06-29 06:55:03)
+  Expired premises      : 0
+  Expired justifications: 0
+  Lost support          : 0
+Added 85 triples from 17 events.
+Current IN-set size       : 1795
+Input facts               : 1246
+Inferred facts            : 549
+Current justification size: 549
+
+=== Rule frequency (cumulative totals) ===
+                   rule  calls  fires  derivations  new_triples
+ transit-active-vehicle      2      2          576           14
+transit-affected-by-jam      2      0            0            0
+
+======================================================================
+Loop 7
+Current Time : 2026-06-29 07:06:03
+Window Start : 2026-06-29 06:56:03
+Window expiry (2026-06-29 06:56:03)
+  Expired premises      : 0
+  Expired justifications: 0
+  Lost support          : 0
+Added 80 triples from 16 events.
+Current IN-set size       : 1882
+Input facts               : 1326
+Inferred facts            : 556
+Current justification size: 556
+
+=== Rule frequency (cumulative totals) ===
+                   rule  calls  fires  derivations  new_triples
+ transit-active-vehicle      2      2          648            8
+transit-affected-by-jam      2      0            0            0
+
+======================================================================
+Loop 8
+Current Time : 2026-06-29 07:07:03
+Window Start : 2026-06-29 06:57:03
+Window expiry (2026-06-29 06:57:03)
+  Expired premises      : 0
+  Expired justifications: 0
+  Lost support          : 0
+Added 120 triples from 24 events.
+Current IN-set size       : 2022
+Input facts               : 1446
+Inferred facts            : 576
+Current justification size: 576
+
+=== Rule frequency (cumulative totals) ===
+                   rule  calls  fires  derivations  new_triples
+ transit-active-vehicle      2      2          772           20
+transit-affected-by-jam      2      0            0            0
+
+======================================================================
+Loop 9
+Current Time : 2026-06-29 07:08:03
+Window Start : 2026-06-29 06:58:03
+Window expiry (2026-06-29 06:58:03)
+  Expired premises      : 0
+  Expired justifications: 0
+  Lost support          : 0
+Added 110 triples from 22 events.
+Current IN-set size       : 2150
+Input facts               : 1556
+Inferred facts            : 594
+Current justification size: 594
+
+=== Rule frequency (cumulative totals) ===
+                   rule  calls  fires  derivations  new_triples
+ transit-active-vehicle      2      2          894           19
+transit-affected-by-jam      2      0            0            0
+
+======================================================================
+Loop 10
+Current Time : 2026-06-29 07:09:03
+Window Start : 2026-06-29 06:59:03
+Window expiry (2026-06-29 06:59:03)
+  Expired premises      : 0
+  Expired justifications: 0
+  Lost support          : 0
+Added 140 triples from 28 events.
+Current IN-set size       : 2308
+Input facts               : 1696
+Inferred facts            : 612
+Current justification size: 612
+
+=== Rule frequency (cumulative totals) ===
+                   rule  calls  fires  derivations  new_triples
+ transit-active-vehicle      2      2         1034           20
+transit-affected-by-jam      2      0            0            0
+
+======================================================================
+Loop 11
+Current Time : 2026-06-29 07:10:03
+Window Start : 2026-06-29 07:00:03
+Window expiry (2026-06-29 07:00:03)
+  Expired premises      : 0
+  Expired justifications: 0
+  Lost support          : 0
+Added 115 triples from 23 events.
+Current IN-set size       : 2441
+Input facts               : 1811
+Inferred facts            : 630
+Current justification size: 630
+
+=== Rule frequency (cumulative totals) ===
+                   rule  calls  fires  derivations  new_triples
+transit-affected-by-jam      2      2           20           10
+ transit-active-vehicle      2      2         1134            8
+
+======================================================================
+Loop 12
+Current Time : 2026-06-29 07:11:03
+Window Start : 2026-06-29 07:01:03
+Window expiry (2026-06-29 07:01:03)
+  Expired premises      : 0
+  Expired justifications: 0
+  Lost support          : 0
+Added 148 triples from 28 events.
+Current IN-set size       : 2629
+Input facts               : 1950
+Inferred facts            : 679
+Current justification size: 679
+
+=== Rule frequency (cumulative totals) ===
+                   rule  calls  fires  derivations  new_triples
+transit-affected-by-jam      2      2          126           37
+ transit-active-vehicle      2      2         1266           17
+
+======================================================================
+Loop 13
+Current Time : 2026-06-29 07:12:03
+Window Start : 2026-06-29 07:02:03
+Window expiry (2026-06-29 07:02:03)
+  Expired premises      : 150
+  Expired justifications: 106
+  Lost support          : 186
+Added 170 triples from 34 events.
+Current IN-set size       : 2630
+Input facts               : 1970
+Inferred facts            : 696
+Current justification size: 696
+
+=== Rule frequency (cumulative totals) ===
+                   rule  calls  fires  derivations  new_triples
+ transit-active-vehicle      3      3         1866           12
+transit-affected-by-jam      3      3          201            5
+
+======================================================================
+Loop 14
+Current Time : 2026-06-29 07:13:03
+Window Start : 2026-06-29 07:03:03
+Window expiry (2026-06-29 07:03:03)
+  Expired premises      : 165
+  Expired justifications: 183
+  Lost support          : 188
+Added 145 triples from 29 events.
+Current IN-set size       : 2606
+Input facts               : 1950
+Inferred facts            : 713
+Current justification size: 713
+
+=== Rule frequency (cumulative totals) ===
+                   rule  calls  fires  derivations  new_triples
+ transit-active-vehicle      2      2         1214           11
+transit-affected-by-jam      2      2          139            6
+
+======================================================================
+Loop 15
+Current Time : 2026-06-29 07:14:03
+Window Start : 2026-06-29 07:04:03
+Window expiry (2026-06-29 07:04:03)
+  Expired premises      : 80
+  Expired justifications: 231
+  Lost support          : 99
+Added 130 triples from 26 events.
+Current IN-set size       : 2670
+Input facts               : 2000
+Inferred facts            : 746
+Current justification size: 746
+
+=== Rule frequency (cumulative totals) ===
+                   rule  calls  fires  derivations  new_triples
+ transit-active-vehicle      3      3         1920           31
+transit-affected-by-jam      3      3          207            2
+
+======================================================================
+Loop 16
+Current Time : 2026-06-29 07:15:03
+Window Start : 2026-06-29 07:05:03
+Window expiry (2026-06-29 07:05:03)
+  Expired premises      : 25
+  Expired justifications: 241
+  Lost support          : 25
+Added 155 triples from 31 events.
+Current IN-set size       : 2815
+Input facts               : 2130
+Inferred facts            : 761
+Current justification size: 761
+
+=== Rule frequency (cumulative totals) ===
+                   rule  calls  fires  derivations  new_triples
+ transit-active-vehicle      2      2         1394           12
+transit-affected-by-jam      2      2          166            3
+
+======================================================================
+Loop 17
+Current Time : 2026-06-29 07:16:03
+Window Start : 2026-06-29 07:06:03
+Window expiry (2026-06-29 07:06:03)
+  Expired premises      : 85
+  Expired justifications: 287
+  Lost support          : 100
+Added 135 triples from 27 events.
+Current IN-set size       : 2877
+Input facts               : 2180
+Inferred facts            : 784
+Current justification size: 784
+
+=== Rule frequency (cumulative totals) ===
+                   rule  calls  fires  derivations  new_triples
+ transit-active-vehicle      3      3         2172           21
+transit-affected-by-jam      3      3          260            2
+
+======================================================================
+Loop 18
+Current Time : 2026-06-29 07:17:03
+Window Start : 2026-06-29 07:07:03
+Window expiry (2026-06-29 07:07:03)
+  Expired premises      : 80
+  Expired justifications: 323
+  Lost support          : 88
+Added 140 triples from 28 events.
+Current IN-set size       : 2956
+Input facts               : 2240
+Inferred facts            : 807
+Current justification size: 807
+
+=== Rule frequency (cumulative totals) ===
+                   rule  calls  fires  derivations  new_triples
+ transit-active-vehicle      2      2         1536           23
+transit-affected-by-jam      2      2          190            1
+
+======================================================================
+Loop 19
+Current Time : 2026-06-29 07:18:03
+Window Start : 2026-06-29 07:08:03
+Window expiry (2026-06-29 07:08:03)
+  Expired premises      : 120
+  Expired justifications: 385
+  Lost support          : 144
+Added 125 triples from 25 events.
+Current IN-set size       : 2957
+Input facts               : 2245
+Inferred facts            : 825
+Current justification size: 825
+
+=== Rule frequency (cumulative totals) ===
+                   rule  calls  fires  derivations  new_triples
+ transit-active-vehicle      3      3         2301           16
+transit-affected-by-jam      3      3          297            3
+
+======================================================================
+Loop 20
+Current Time : 2026-06-29 07:19:03
+Window Start : 2026-06-29 07:09:03
+Window expiry (2026-06-29 07:09:03)
+  Expired premises      : 110
+  Expired justifications: 446
+  Lost support          : 130
+Added 115 triples from 23 events.
+Current IN-set size       : 2948
+Input facts               : 2250
+Inferred facts            : 829
+Current justification size: 829
+
+=== Rule frequency (cumulative totals) ===
+                   rule  calls  fires  derivations  new_triples
+ transit-active-vehicle      2      2         1502            4
+transit-affected-by-jam      2      2          190            0
+
+======================================================================
+Loop 21
+Current Time : 2026-06-29 07:20:03
+Window Start : 2026-06-29 07:10:03
+Window expiry (2026-06-29 07:10:03)
+  Expired premises      : 140
+  Expired justifications: 516
+  Lost support          : 162
+Added 170 triples from 34 events.
+Current IN-set size       : 2974
+Input facts               : 2280
+Inferred facts            : 842
+Current justification size: 842
+
+=== Rule frequency (cumulative totals) ===
+                   rule  calls  fires  derivations  new_triples
+ transit-active-vehicle      2      2         1502            9
+transit-affected-by-jam      2      2          187            4
+
+======================================================================
+Loop 22
+Current Time : 2026-06-29 07:21:03
+Window Start : 2026-06-29 07:11:03
+Window expiry (2026-06-29 07:11:03)
+  Expired premises      : 115
+  Expired justifications: 576
+  Lost support          : 123
+Added 155 triples from 31 events.
+Current IN-set size       : 3025
+Input facts               : 2320
+Inferred facts            : 858
+Current justification size: 858
+
+=== Rule frequency (cumulative totals) ===
+                   rule  calls  fires  derivations  new_triples
+ transit-active-vehicle      2      2         1564           18
+transit-affected-by-jam      2      2          185            0
+
+======================================================================
+Loop 23
+Current Time : 2026-06-29 07:22:03
+Window Start : 2026-06-29 07:12:03
+Window expiry (2026-06-29 07:12:03)
+  Expired premises      : 148
+  Expired justifications: 698
+  Lost support          : 179
+Added 135 triples from 27 events.
+Current IN-set size       : 2994
+Input facts               : 2307
+Inferred facts            : 870
+Current justification size: 843
+
+=== Rule frequency (cumulative totals) ===
+                   rule  calls  fires  derivations  new_triples
+ transit-active-vehicle      2      2         1520           12
+transit-affected-by-jam      2      2          113            0
+
+======================================================================
+Loop 24
+Current Time : 2026-06-29 07:23:03
+Window Start : 2026-06-29 07:13:03
+Window expiry (2026-06-29 07:13:03)
+  Expired premises      : 170
+  Expired justifications: 689
+  Lost support          : 189
+Added 180 triples from 36 events.
+Current IN-set size       : 3019
+Input facts               : 2317
+Inferred facts            : 889
+Current justification size: 846
+
+=== Rule frequency (cumulative totals) ===
+                   rule  calls  fires  derivations  new_triples
+ transit-active-vehicle      2      2         1556           20
+transit-affected-by-jam      2      2          111            1
+
+======================================================================
+Loop 25
+Current Time : 2026-06-29 07:24:03
+Window Start : 2026-06-29 07:14:03
+Window expiry (2026-06-29 07:14:03)
+  Expired premises      : 145
+  Expired justifications: 676
+  Lost support          : 161
+Added 170 triples from 34 events.
+Current IN-set size       : 3052
+Input facts               : 2342
+Inferred facts            : 901
+Current justification size: 847
+
+=== Rule frequency (cumulative totals) ===
+                   rule  calls  fires  derivations  new_triples
+ transit-active-vehicle      2      2         1610           16
+transit-affected-by-jam      2      2           98            0
+
+======================================================================
+Loop 26
+Current Time : 2026-06-29 07:25:03
+Window Start : 2026-06-29 07:15:03
+Window expiry (2026-06-29 07:15:03)
+  Expired premises      : 130
+  Expired justifications: 711
+  Lost support          : 163
+Added 115 triples from 23 events.
+Current IN-set size       : 3021
+Input facts               : 2327
+Inferred facts            : 910
+Current justification size: 856
+
+=== Rule frequency (cumulative totals) ===
+                   rule  calls  fires  derivations  new_triples
+ transit-active-vehicle      3      3         2322            8
+transit-affected-by-jam      3      3          140            2
+
+======================================================================
+Loop 27
+Current Time : 2026-06-29 07:26:03
+Window Start : 2026-06-29 07:16:03
+Window expiry (2026-06-29 07:16:03)
+  Expired premises      : 155
+  Expired justifications: 779
+  Lost support          : 170
+Added 180 triples from 36 events.
+Current IN-set size       : 3053
+Input facts               : 2352
+Inferred facts            : 921
+Current justification size: 860
+
+=== Rule frequency (cumulative totals) ===
+                   rule  calls  fires  derivations  new_triples
+ transit-active-vehicle      2      2         1590           16
+transit-affected-by-jam      2      2           92            1
+
+======================================================================
+Loop 28
+Current Time : 2026-06-29 07:27:03
+Window Start : 2026-06-29 07:17:03
+Window expiry (2026-06-29 07:17:03)
+  Expired premises      : 135
+  Expired justifications: 811
+  Lost support          : 160
+Added 160 triples from 32 events.
+Current IN-set size       : 3073
+Input facts               : 2377
+Inferred facts            : 934
+Current justification size: 872
+
+=== Rule frequency (cumulative totals) ===
+                   rule  calls  fires  derivations  new_triples
+ transit-active-vehicle      2      2         1592           16
+transit-affected-by-jam      2      2          110            0
+
+======================================================================
+Loop 29
+Current Time : 2026-06-29 07:28:03
+Window Start : 2026-06-29 07:18:03
+Window expiry (2026-06-29 07:18:03)
+  Expired premises      : 140
+  Expired justifications: 863
+  Lost support          : 167
+Added 130 triples from 26 events.
+Current IN-set size       : 3058
+Input facts               : 2367
+Inferred facts            : 946
+Current justification size: 871
+
+=== Rule frequency (cumulative totals) ===
+                   rule  calls  fires  derivations  new_triples
+ transit-active-vehicle      3      3         2355           17
+transit-affected-by-jam      3      3           97            2
+
+======================================================================
+Loop 30
+Current Time : 2026-06-29 07:29:03
+Window Start : 2026-06-29 07:19:03
+Window expiry (2026-06-29 07:19:03)
+  Expired premises      : 125
+  Expired justifications: 867
+  Lost support          : 141
+Added 175 triples from 35 events.
+Current IN-set size       : 3118
+Input facts               : 2417
+Inferred facts            : 962
+Current justification size: 878
+
+=== Rule frequency (cumulative totals) ===
+                   rule  calls  fires  derivations  new_triples
+ transit-active-vehicle      2      2         1630           20
+transit-affected-by-jam      2      2           72            2
+
+======================================================================
+Loop 31
+Current Time : 2026-06-29 07:30:03
+Window Start : 2026-06-29 07:20:03
+Window expiry (2026-06-29 07:20:03)
+  Expired premises      : 115
+  Expired justifications: 846
+  Lost support          : 120
+Added 105 triples from 21 events.
+Current IN-set size       : 3139
+Input facts               : 2407
+Inferred facts            : 985
+Current justification size: 890
+
+=== Rule frequency (cumulative totals) ===
+                   rule  calls  fires  derivations  new_triples
+ transit-active-vehicle      2      2         1660           18
+transit-affected-by-jam      2      2          120           11
+
+======================================================================
+Loop 32
+Current Time : 2026-06-29 07:31:03
+Window Start : 2026-06-29 07:21:03
+Window expiry (2026-06-29 07:21:03)
+  Expired premises      : 170
+  Expired justifications: 845
+  Lost support          : 191
+Added 90 triples from 18 events.
+Current IN-set size       : 3051
+Input facts               : 2327
+Inferred facts            : 992
+Current justification size: 897
+
+=== Rule frequency (cumulative totals) ===
+                   rule  calls  fires  derivations  new_triples
+ transit-active-vehicle      3      3         2415           12
+transit-affected-by-jam      3      3          158            0
+
+======================================================================
+Loop 33
+Current Time : 2026-06-29 07:32:03
+Window Start : 2026-06-29 07:22:03
+Window expiry (2026-06-29 07:22:03)
+  Expired premises      : 155
+  Expired justifications: 874
+  Lost support          : 178
+Added 130 triples from 26 events.
+Current IN-set size       : 3026
+Input facts               : 2302
+Inferred facts            : 1003
+Current justification size: 885
+
+=== Rule frequency (cumulative totals) ===
+                   rule  calls  fires  derivations  new_triples
+ transit-active-vehicle      3      3         2370           11
+transit-affected-by-jam      3      3          172            1
+
+======================================================================
+Loop 34
+Current Time : 2026-06-29 07:33:03
+Window Start : 2026-06-29 07:23:03
+Window expiry (2026-06-29 07:23:03)
+  Expired premises      : 135
+  Expired justifications: 816
+  Lost support          : 149
+Added 75 triples from 15 events.
+Current IN-set size       : 2953
+Input facts               : 2242
+Inferred facts            : 1003
+Current justification size: 873
+
+=== Rule frequency (cumulative totals) ===
+                   rule  calls  fires  derivations  new_triples
+ transit-active-vehicle      2      2         1506            0
+transit-affected-by-jam      2      2          114            0
+
+======================================================================
+Loop 35
+Current Time : 2026-06-29 07:34:03
+Window Start : 2026-06-29 07:24:03
+Window expiry (2026-06-29 07:24:03)
+  Expired premises      : 180
+  Expired justifications: 835
+  Lost support          : 212
+Added 100 triples from 20 events.
+Current IN-set size       : 2861
+Input facts               : 2162
+Inferred facts            : 1013
+Current justification size: 882
+
+=== Rule frequency (cumulative totals) ===
+                   rule  calls  fires  derivations  new_triples
+ transit-active-vehicle      3      3         2145           17
+transit-affected-by-jam      3      3          154            3
+
+======================================================================
+Loop 36
+Current Time : 2026-06-29 07:35:03
+Window Start : 2026-06-29 07:25:03
+Window expiry (2026-06-29 07:25:03)
+  Expired premises      : 170
+  Expired justifications: 853
+  Lost support          : 198
+Added 140 triples from 28 events.
+Current IN-set size       : 2817
+Input facts               : 2132
+Inferred facts            : 1021
+Current justification size: 868
+
+=== Rule frequency (cumulative totals) ===
+                   rule  calls  fires  derivations  new_triples
+ transit-active-vehicle      3      3         2049            7
+transit-affected-by-jam      3      3          206            4
+
+======================================================================
+Loop 37
+Current Time : 2026-06-29 07:36:03
+Window Start : 2026-06-29 07:26:03
+Window expiry (2026-06-29 07:26:03)
+  Expired premises      : 115
+  Expired justifications: 821
+  Lost support          : 126
+Added 125 triples from 25 events.
+Current IN-set size       : 2827
+Input facts               : 2142
+Inferred facts            : 1025
+Current justification size: 864
+
+=== Rule frequency (cumulative totals) ===
+                   rule  calls  fires  derivations  new_triples
+ transit-active-vehicle      3      3         2061            4
+transit-affected-by-jam      3      3          206            2
+
+======================================================================
+Loop 38
+Current Time : 2026-06-29 07:37:03
+Window Start : 2026-06-29 07:27:03
+Window expiry (2026-06-29 07:27:03)
+  Expired premises      : 180
+  Expired justifications: 841
+  Lost support          : 203
+Added 155 triples from 31 events.
+Current IN-set size       : 2796
+Input facts               : 2117
+Inferred facts            : 1032
+Current justification size: 854
+
+=== Rule frequency (cumulative totals) ===
+                   rule  calls  fires  derivations  new_triples
+ transit-active-vehicle      2      2         1342           10
+transit-affected-by-jam      2      2          143            0
+
+======================================================================
+Loop 39
+Current Time : 2026-06-29 07:38:03
+Window Start : 2026-06-29 07:28:03
+Window expiry (2026-06-29 07:28:03)
+  Expired premises      : 160
+  Expired justifications: 852
+  Lost support          : 181
+Added 130 triples from 26 events.
+Current IN-set size       : 2780
+Input facts               : 2087
+Inferred facts            : 1047
+Current justification size: 855
+
+=== Rule frequency (cumulative totals) ===
+                   rule  calls  fires  derivations  new_triples
+ transit-active-vehicle      3      3         2031           24
+transit-affected-by-jam      3      3          207            1
+
+======================================================================
+Loop 40
+Current Time : 2026-06-29 07:39:03
+Window Start : 2026-06-29 07:29:03
+Window expiry (2026-06-29 07:29:03)
+  Expired premises      : 130
+  Expired justifications: 817
+  Lost support          : 155
+Added 175 triples from 35 events.
+Current IN-set size       : 2838
+Input facts               : 2132
+Inferred facts            : 1069
+Current justification size: 871
+
+=== Rule frequency (cumulative totals) ===
+                   rule  calls  fires  derivations  new_triples
+ transit-active-vehicle      2      2         1398           22
+transit-affected-by-jam      2      2          186            6
+
+======================================================================
+Loop 41
+Current Time : 2026-06-29 07:40:03
+Window Start : 2026-06-29 07:30:03
+Window expiry (2026-06-29 07:30:03)
+  Expired premises      : 175
+  Expired justifications: 851
+  Lost support          : 209
+Added 155 triples from 31 events.
+Current IN-set size       : 2815
+Input facts               : 2112
+Inferred facts            : 1078
+Current justification size: 884
+
+=== Rule frequency (cumulative totals) ===
+                   rule  calls  fires  derivations  new_triples
+ transit-active-vehicle      2      2         1362           15
+transit-affected-by-jam      2      2          204            5
+
+======================================================================
+Loop 42
+Current Time : 2026-06-29 07:41:03
+Window Start : 2026-06-29 07:31:03
+Window expiry (2026-06-29 07:31:03)
+  Expired premises      : 105
+  Expired justifications: 889
+  Lost support          : 142
+Added 145 triples from 29 events.
+Current IN-set size       : 2861
+Input facts               : 2152
+Inferred facts            : 1096
+Current justification size: 898
+
+=== Rule frequency (cumulative totals) ===
+                   rule  calls  fires  derivations  new_triples
+ transit-active-vehicle      3      3         2118           23
+transit-affected-by-jam      3      3          248            2
+
+======================================================================
+Loop 43
+Current Time : 2026-06-29 07:42:03
+Window Start : 2026-06-29 07:32:03
+Window expiry (2026-06-29 07:32:03)
+  Expired premises      : 90
+  Expired justifications: 857
+  Lost support          : 104
+Added 190 triples from 38 events.
+Current IN-set size       : 2961
+Input facts               : 2252
+Inferred facts            : 1101
+Current justification size: 889
+
+=== Rule frequency (cumulative totals) ===
+                   rule  calls  fires  derivations  new_triples
+ transit-active-vehicle      2      2         1474            8
+transit-affected-by-jam      2      2          225            0
+
+======================================================================
+Loop 44
+Current Time : 2026-06-29 07:43:03
+Window Start : 2026-06-29 07:33:03
+Window expiry (2026-06-29 07:33:03)
+  Expired premises      : 130
+  Expired justifications: 847
+  Lost support          : 149
+Added 235 triples from 47 events.
+Current IN-set size       : 3088
+Input facts               : 2357
+Inferred facts            : 1116
+Current justification size: 905
+
+=== Rule frequency (cumulative totals) ===
+                   rule  calls  fires  derivations  new_triples
+ transit-active-vehicle      3      3         2349           22
+transit-affected-by-jam      3      3          456            7
+
+======================================================================
+Loop 45
+Current Time : 2026-06-29 07:44:03
+Window Start : 2026-06-29 07:34:03
+Window expiry (2026-06-29 07:34:03)
+  Expired premises      : 75
+  Expired justifications: 809
+  Lost support          : 77
+Added 130 triples from 26 events.
+Current IN-set size       : 3163
+Input facts               : 2412
+Inferred facts            : 1127
+Current justification size: 900
+
+=== Rule frequency (cumulative totals) ===
+                   rule  calls  fires  derivations  new_triples
+ transit-active-vehicle      2      2         1648           12
+transit-affected-by-jam      2      2          329            2
+
+======================================================================
+Loop 46
+Current Time : 2026-06-29 07:45:03
+Window Start : 2026-06-29 07:35:03
+Window expiry (2026-06-29 07:35:03)
+  Expired premises      : 100
+  Expired justifications: 766
+  Lost support          : 120
+Added 180 triples from 36 events.
+Current IN-set size       : 3250
+Input facts               : 2492
+Inferred facts            : 1140
+Current justification size: 904
+
+=== Rule frequency (cumulative totals) ===
+                   rule  calls  fires  derivations  new_triples
+ transit-active-vehicle      2      2         1714           16
+transit-affected-by-jam      2      2          343            5
+
+======================================================================
+Loop 47
+Current Time : 2026-06-29 07:46:03
+Window Start : 2026-06-29 07:36:03
+Window expiry (2026-06-29 07:36:03)
+  Expired premises      : 140
+  Expired justifications: 751
+  Lost support          : 150
+Added 185 triples from 37 events.
+Current IN-set size       : 3314
+Input facts               : 2537
+Inferred facts            : 1151
+Current justification size: 921
+
+=== Rule frequency (cumulative totals) ===
+                   rule  calls  fires  derivations  new_triples
+ transit-active-vehicle      2      2         1778           17
+transit-affected-by-jam      2      2          383            7
+
+======================================================================
+Loop 48
+Current Time : 2026-06-29 07:47:03
+Window Start : 2026-06-29 07:37:03
+Window expiry (2026-06-29 07:37:03)
+  Expired premises      : 125
+  Expired justifications: 755
+  Lost support          : 136
+Added 155 triples from 31 events.
+Current IN-set size       : 3340
+Input facts               : 2567
+Inferred facts            : 1155
+Current justification size: 913
+
+=== Rule frequency (cumulative totals) ===
+                   rule  calls  fires  derivations  new_triples
+ transit-active-vehicle      2      2         1792            4
+transit-affected-by-jam      2      2          373            0
+
+======================================================================
+Loop 49
+Current Time : 2026-06-29 07:48:03
+Window Start : 2026-06-29 07:38:03
+Window expiry (2026-06-29 07:38:03)
+  Expired premises      : 155
+  Expired justifications: 743
+  Lost support          : 185
+Added 130 triples from 26 events.
+Current IN-set size       : 3306
+Input facts               : 2542
+Inferred facts            : 1166
+Current justification size: 914
+
+=== Rule frequency (cumulative totals) ===
+                   rule  calls  fires  derivations  new_triples
+ transit-active-vehicle      2      2         1798           15
+transit-affected-by-jam      2      2          278            1
+
+======================================================================
+Loop 50
+Current Time : 2026-06-29 07:49:03
+Window Start : 2026-06-29 07:39:03
+Window expiry (2026-06-29 07:39:03)
+  Expired premises      : 130
+  Expired justifications: 748
+  Lost support          : 159
+Added 230 triples from 46 events.
+Current IN-set size       : 3424
+Input facts               : 2642
+Inferred facts            : 1191
+Current justification size: 937
+
+=== Rule frequency (cumulative totals) ===
+                   rule  calls  fires  derivations  new_triples
+ transit-active-vehicle      3      3         2832           39
+transit-affected-by-jam      3      3          446            1
+
+======================================================================
+Loop 51
+Current Time : 2026-06-29 07:50:03
+Window Start : 2026-06-29 07:40:03
+Window expiry (2026-06-29 07:40:03)
+  Expired premises      : 175
+  Expired justifications: 794
+  Lost support          : 217
+Added 120 triples from 24 events.
+Current IN-set size       : 3354
+Input facts               : 2587
+Inferred facts            : 1200
+Current justification size: 928
+
+=== Rule frequency (cumulative totals) ===
+                   rule  calls  fires  derivations  new_triples
+ transit-active-vehicle      2      2         1828           12
+transit-affected-by-jam      2      2          230            0
+
+======================================================================
+Loop 52
+Current Time : 2026-06-29 07:51:03
+Window Start : 2026-06-29 07:41:03
+Window expiry (2026-06-29 07:41:03)
+  Expired premises      : 155
+  Expired justifications: 784
+  Lost support          : 172
+Added 210 triples from 42 events.
+Current IN-set size       : 3424
+Input facts               : 2642
+Inferred facts            : 1214
+Current justification size: 931
+
+=== Rule frequency (cumulative totals) ===
+                   rule  calls  fires  derivations  new_triples
+ transit-active-vehicle      2      2         1888           20
+transit-affected-by-jam      2      2          264            1
+
+======================================================================
+Loop 53
+Current Time : 2026-06-29 07:52:03
+Window Start : 2026-06-29 07:42:03
+Window expiry (2026-06-29 07:42:03)
+  Expired premises      : 145
+  Expired justifications: 791
+  Lost support          : 177
+Added 190 triples from 38 events.
+Current IN-set size       : 3474
+Input facts               : 2687
+Inferred facts            : 1229
+Current justification size: 939
+
+=== Rule frequency (cumulative totals) ===
+                   rule  calls  fires  derivations  new_triples
+ transit-active-vehicle      2      2         1910           21
+transit-affected-by-jam      2      2          329            0
+
+======================================================================
+Loop 54
+Current Time : 2026-06-29 07:53:03
+Window Start : 2026-06-29 07:43:03
+Window expiry (2026-06-29 07:43:03)
+  Expired premises      : 190
+  Expired justifications: 852
+  Lost support          : 202
+Added 164 triples from 32 events.
+Current IN-set size       : 3471
+Input facts               : 2661
+Inferred facts            : 1236
+Current justification size: 943
+
+=== Rule frequency (cumulative totals) ===
+                   rule  calls  fires  derivations  new_triples
+ transit-active-vehicle      2      2         1898           10
+transit-affected-by-jam      2      2          523            5
+
+======================================================================
+Loop 55
+Current Time : 2026-06-29 07:54:03
+Window Start : 2026-06-29 07:44:03
+Window expiry (2026-06-29 07:44:03)
+  Expired premises      : 235
+  Expired justifications: 937
+  Lost support          : 267
+Added 145 triples from 29 events.
+Current IN-set size       : 3371
+Input facts               : 2571
+Inferred facts            : 1246
+Current justification size: 959
+
+=== Rule frequency (cumulative totals) ===
+                   rule  calls  fires  derivations  new_triples
+ transit-active-vehicle      3      3         2739           17
+transit-affected-by-jam      3      3          704            1
+
+======================================================================
+Loop 56
+Current Time : 2026-06-29 07:55:03
+Window Start : 2026-06-29 07:45:03
+Window expiry (2026-06-29 07:45:03)
+  Expired premises      : 130
+  Expired justifications: 994
+  Lost support          : 148
+Added 170 triples from 34 events.
+Current IN-set size       : 3418
+Input facts               : 2611
+Inferred facts            : 1258
+Current justification size: 961
+
+=== Rule frequency (cumulative totals) ===
+                   rule  calls  fires  derivations  new_triples
+ transit-active-vehicle      2      2         1864           14
+transit-affected-by-jam      2      2          456            1
+
+======================================================================
+Loop 57
+Current Time : 2026-06-29 07:56:03
+Window Start : 2026-06-29 07:46:03
+Window expiry (2026-06-29 07:46:03)
+  Expired premises      : 180
+  Expired justifications: 1030
+  Lost support          : 202
+Added 155 triples from 31 events.
+Current IN-set size       : 3390
+Input facts               : 2586
+Inferred facts            : 1266
+Current justification size: 964
+
+=== Rule frequency (cumulative totals) ===
+                   rule  calls  fires  derivations  new_triples
+ transit-active-vehicle      2      2         1838            9
+transit-affected-by-jam      2      2          412            1
+
+======================================================================
+Loop 58
+Current Time : 2026-06-29 07:57:03
+Window Start : 2026-06-29 07:47:03
+Window expiry (2026-06-29 07:47:03)
+  Expired premises      : 185
+  Expired justifications: 1085
+  Lost support          : 213
+Added 140 triples from 28 events.
+Current IN-set size       : 3328
+Input facts               : 2541
+Inferred facts            : 1269
+Current justification size: 964
+
+=== Rule frequency (cumulative totals) ===
+                   rule  calls  fires  derivations  new_triples
+ transit-active-vehicle      2      2         1778            5
+transit-affected-by-jam      2      2          400            0
+
+======================================================================
+Loop 59
+Current Time : 2026-06-29 07:58:03
+Window Start : 2026-06-29 07:48:03
+Window expiry (2026-06-29 07:48:03)
+  Expired premises      : 155
+  Expired justifications: 1083
+  Lost support          : 162
+Added 140 triples from 28 events.
+Current IN-set size       : 3325
+Input facts               : 2526
+Inferred facts            : 1276
+Current justification size: 963
+
+=== Rule frequency (cumulative totals) ===
+                   rule  calls  fires  derivations  new_triples
+ transit-active-vehicle      2      2         1790            8
+transit-affected-by-jam      2      2          434            1
+
+======================================================================
+Loop 60
+Current Time : 2026-06-29 07:59:03
+Window Start : 2026-06-29 07:49:03
+Window expiry (2026-06-29 07:49:03)
+  Expired premises      : 130
+  Expired justifications: 1041
+  Lost support          : 156
+Added 125 triples from 25 events.
+Current IN-set size       : 3312
+Input facts               : 2521
+Inferred facts            : 1284
+Current justification size: 957
+
+=== Rule frequency (cumulative totals) ===
+                   rule  calls  fires  derivations  new_triples
+ transit-active-vehicle      3      3         2628           10
+transit-affected-by-jam      3      3          660            3
+
+======================================================================
+Loop 61
+Current Time : 2026-06-29 08:00:03
+Window Start : 2026-06-29 07:50:03
+Window expiry (2026-06-29 07:50:03)
+  Expired premises      : 230
+  Expired justifications: 1097
+  Lost support          : 293
+Added 130 triples from 26 events.
+Current IN-set size       : 3168
+Input facts               : 2421
+Inferred facts            : 1290
+Current justification size: 946
+
+=== Rule frequency (cumulative totals) ===
+                   rule  calls  fires  derivations  new_triples
+ transit-active-vehicle      2      2         1616            7
+transit-affected-by-jam      2      2          402            1
+
+======================================================================
+Loop 62
+Current Time : 2026-06-29 08:01:03
+Window Start : 2026-06-29 07:51:03
+Window expiry (2026-06-29 07:51:03)
+  Expired premises      : 120
+  Expired justifications: 1030
+  Lost support          : 139
+Added 130 triples from 26 events.
+Current IN-set size       : 3173
+Input facts               : 2431
+Inferred facts            : 1297
+Current justification size: 947
+
+=== Rule frequency (cumulative totals) ===
+                   rule  calls  fires  derivations  new_triples
+ transit-active-vehicle      2      2         1610            9
+transit-affected-by-jam      2      2          413            0
+
+======================================================================
+Loop 63
+Current Time : 2026-06-29 08:02:03
+Window Start : 2026-06-29 07:52:03
+Window expiry (2026-06-29 07:52:03)
+  Expired premises      : 210
+  Expired justifications: 1082
+  Lost support          : 245
+Added 110 triples from 22 events.
+Current IN-set size       : 3068
+Input facts               : 2331
+Inferred facts            : 1309
+Current justification size: 943
+
+=== Rule frequency (cumulative totals) ===
+                   rule  calls  fires  derivations  new_triples
+ transit-active-vehicle      3      3         2304           17
+transit-affected-by-jam      3      3          585            0
+
+======================================================================
+Loop 64
+Current Time : 2026-06-29 08:03:03
+Window Start : 2026-06-29 07:53:03
+Window expiry (2026-06-29 07:53:03)
+  Expired premises      : 190
+  Expired justifications: 1128
+  Lost support          : 226
+Added 100 triples from 20 events.
+Current IN-set size       : 2958
+Input facts               : 2241
+Inferred facts            : 1317
+Current justification size: 946
+
+=== Rule frequency (cumulative totals) ===
+                   rule  calls  fires  derivations  new_triples
+ transit-active-vehicle      3      3         2178            9
+transit-affected-by-jam      3      3          388            0
+
+======================================================================
+Loop 65
+Current Time : 2026-06-29 08:04:03
+Window Start : 2026-06-29 07:54:03
+Window expiry (2026-06-29 07:54:03)
+  Expired premises      : 164
+  Expired justifications: 1213
+  Lost support          : 180
+Added 140 triples from 28 events.
+Current IN-set size       : 2945
+Input facts               : 2217
+Inferred facts            : 1329
+Current justification size: 942
+
+=== Rule frequency (cumulative totals) ===
+                   rule  calls  fires  derivations  new_triples
+ transit-active-vehicle      2      2         1452           16
+transit-affected-by-jam      2      2          203            0
+
+======================================================================
+Loop 66
+Current Time : 2026-06-29 08:05:03
+Window Start : 2026-06-29 07:55:03
+Window expiry (2026-06-29 07:55:03)
+  Expired premises      : 145
+  Expired justifications: 1150
+  Lost support          : 175
+Added 135 triples from 27 events.
+Current IN-set size       : 2931
+Input facts               : 2207
+Inferred facts            : 1340
+Current justification size: 948
+
+=== Rule frequency (cumulative totals) ===
+                   rule  calls  fires  derivations  new_triples
+ transit-active-vehicle      2      2         1446           20
+transit-affected-by-jam      2      2          207            0
+
+======================================================================
+Loop 67
+Current Time : 2026-06-29 08:06:03
+Window Start : 2026-06-29 07:56:03
+Window expiry (2026-06-29 07:56:03)
+  Expired premises      : 170
+  Expired justifications: 1165
+  Lost support          : 198
+Added 115 triples from 23 events.
+Current IN-set size       : 2867
+Input facts               : 2152
+Inferred facts            : 1349
+Current justification size: 944
+
+=== Rule frequency (cumulative totals) ===
+                   rule  calls  fires  derivations  new_triples
+ transit-active-vehicle      2      2         1384           11
+transit-affected-by-jam      2      2          195            0
+
+======================================================================
+Loop 68
+Current Time : 2026-06-29 08:07:03
+Window Start : 2026-06-29 07:57:03
+Window expiry (2026-06-29 07:57:03)
+  Expired premises      : 155
+  Expired justifications: 1129
+  Lost support          : 176
+Added 135 triples from 27 events.
+Current IN-set size       : 2849
+Input facts               : 2132
+Inferred facts            : 1359
+Current justification size: 939
+
+=== Rule frequency (cumulative totals) ===
+                   rule  calls  fires  derivations  new_triples
+ transit-active-vehicle      2      2         1374           12
+transit-affected-by-jam      2      2          193            0
+
+======================================================================
+Loop 69
+Current Time : 2026-06-29 08:08:03
+Window Start : 2026-06-29 07:58:03
+Window expiry (2026-06-29 07:58:03)
+  Expired premises      : 140
+  Expired justifications: 1090
+  Lost support          : 162
+Added 105 triples from 21 events.
+Current IN-set size       : 2806
+Input facts               : 2097
+Inferred facts            : 1364
+Current justification size: 943
+
+=== Rule frequency (cumulative totals) ===
+                   rule  calls  fires  derivations  new_triples
+ transit-active-vehicle      3      3         2025            9
+transit-affected-by-jam      3      3          274            0
+
+======================================================================
+Loop 70
+Current Time : 2026-06-29 08:09:03
+Window Start : 2026-06-29 07:59:03
+Window expiry (2026-06-29 07:59:03)
+  Expired premises      : 140
+  Expired justifications: 1115
+  Lost support          : 157
+Added 125 triples from 25 events.
+Current IN-set size       : 2788
+Input facts               : 2082
+Inferred facts            : 1367
+Current justification size: 937
+
+=== Rule frequency (cumulative totals) ===
+                   rule  calls  fires  derivations  new_triples
+ transit-active-vehicle      2      2         1312            5
+transit-affected-by-jam      2      2          169            3
+
+======================================================================
+Loop 71
+Current Time : 2026-06-29 08:10:03
+Window Start : 2026-06-29 08:00:03
+Window expiry (2026-06-29 08:00:03)
+  Expired premises      : 125
+  Expired justifications: 1097
+  Lost support          : 139
+Added 135 triples from 27 events.
+Current IN-set size       : 2797
+Input facts               : 2092
+Inferred facts            : 1371
+Current justification size: 899
+
+=== Rule frequency (cumulative totals) ===
+                   rule  calls  fires  derivations  new_triples
+ transit-active-vehicle      2      2         1322            6
+transit-affected-by-jam      2      2          188            1
+
+======================================================================
+Loop 72
+Current Time : 2026-06-29 08:11:03
+Window Start : 2026-06-29 08:01:03
+Window expiry (2026-06-29 08:01:03)
+  Expired premises      : 130
+  Expired justifications: 1013
+  Lost support          : 147
+Added 125 triples from 25 events.
+Current IN-set size       : 2804
+Input facts               : 2087
+Inferred facts            : 1383
+Current justification size: 902
+
+=== Rule frequency (cumulative totals) ===
+                   rule  calls  fires  derivations  new_triples
+ transit-active-vehicle      2      2         1348           16
+transit-affected-by-jam      2      2          152            0
+
+======================================================================
+Loop 73
+Current Time : 2026-06-29 08:12:03
+Window Start : 2026-06-29 08:02:03
+Window expiry (2026-06-29 08:02:03)
+  Expired premises      : 130
+  Expired justifications: 1015
+  Lost support          : 149
+Added 115 triples from 23 events.
+Current IN-set size       : 2792
+Input facts               : 2072
+Inferred facts            : 1391
+Current justification size: 894
+
+=== Rule frequency (cumulative totals) ===
+                   rule  calls  fires  derivations  new_triples
+ transit-active-vehicle      2      2         1342           12
+transit-affected-by-jam      2      2          174            0
+
+======================================================================
+Loop 74
+Current Time : 2026-06-29 08:13:03
+Window Start : 2026-06-29 08:03:03
+Window expiry (2026-06-29 08:03:03)
+  Expired premises      : 110
+  Expired justifications: 966
+  Lost support          : 139
+Added 115 triples from 23 events.
+Current IN-set size       : 2795
+Input facts               : 2077
+Inferred facts            : 1401
+Current justification size: 882
+
+=== Rule frequency (cumulative totals) ===
+                   rule  calls  fires  derivations  new_triples
+ transit-active-vehicle      3      3         2010           18
+transit-affected-by-jam      3      3          287            3
+
+======================================================================
+Loop 75
+Current Time : 2026-06-29 08:14:03
+Window Start : 2026-06-29 08:04:03
+Window expiry (2026-06-29 08:04:03)
+  Expired premises      : 100
+  Expired justifications: 855
+  Lost support          : 127
+Added 110 triples from 22 events.
+Current IN-set size       : 2788
+Input facts               : 2087
+Inferred facts            : 1405
+Current justification size: 871
+
+=== Rule frequency (cumulative totals) ===
+                   rule  calls  fires  derivations  new_triples
+ transit-active-vehicle      2      2         1324            4
+transit-affected-by-jam      2      2          150            0
+
+======================================================================
+Loop 76
+Current Time : 2026-06-29 08:15:03
+Window Start : 2026-06-29 08:05:03
+Window expiry (2026-06-29 08:05:03)
+  Expired premises      : 140
+  Expired justifications: 829
+  Lost support          : 200
+Added 130 triples from 26 events.
+Current IN-set size       : 2719
+Input facts               : 2077
+Inferred facts            : 1406
+Current justification size: 855
+
+=== Rule frequency (cumulative totals) ===
+                   rule  calls  fires  derivations  new_triples
+ transit-active-vehicle      2      2         1282            1
+transit-affected-by-jam      2      2           54            0
+
+======================================================================
+Loop 77
+Current Time : 2026-06-29 08:16:03
+Window Start : 2026-06-29 08:06:03
+Window expiry (2026-06-29 08:06:03)
+  Expired premises      : 135
+  Expired justifications: 830
+  Lost support          : 159
+Added 65 triples from 13 events.
+Current IN-set size       : 2634
+Input facts               : 2007
+Inferred facts            : 1406
+Current justification size: 837
+
+=== Rule frequency (cumulative totals) ===
+                   rule  calls  fires  derivations  new_triples
+transit-affected-by-jam      2      2           76            1
+ transit-active-vehicle      2      2         1180            0
+
+======================================================================
+Loop 78
+Current Time : 2026-06-29 08:17:03
+Window Start : 2026-06-29 08:07:03
+Window expiry (2026-06-29 08:07:03)
+  Expired premises      : 115
+  Expired justifications: 790
+  Lost support          : 136
+Added 125 triples from 25 events.
+Current IN-set size       : 2658
+Input facts               : 2017
+Inferred facts            : 1415
+Current justification size: 840
+
+=== Rule frequency (cumulative totals) ===
+                   rule  calls  fires  derivations  new_triples
+ transit-active-vehicle      3      3         1788           17
+transit-affected-by-jam      3      3          165            3
+
+======================================================================
+Loop 79
+Current Time : 2026-06-29 08:18:03
+Window Start : 2026-06-29 08:08:03
+Window expiry (2026-06-29 08:08:03)
+  Expired premises      : 135
+  Expired justifications: 788
+  Lost support          : 158
+Added 125 triples from 25 events.
+Current IN-set size       : 2661
+Input facts               : 2007
+Inferred facts            : 1431
+Current justification size: 861
+
+=== Rule frequency (cumulative totals) ===
+                   rule  calls  fires  derivations  new_triples
+ transit-active-vehicle      3      3         1818           29
+transit-affected-by-jam      3      3          167            0
+
+======================================================================
+Loop 80
+Current Time : 2026-06-29 08:19:03
+Window Start : 2026-06-29 08:09:03
+Window expiry (2026-06-29 08:09:03)
+  Expired premises      : 105
+  Expired justifications: 767
+  Lost support          : 118
+Added 75 triples from 15 events.
+Current IN-set size       : 2633
+Input facts               : 1977
+Inferred facts            : 1437
+Current justification size: 857
+
+=== Rule frequency (cumulative totals) ===
+                   rule  calls  fires  derivations  new_triples
+ transit-active-vehicle      3      3         1800           10
+transit-affected-by-jam      3      3          165            0
+
+======================================================================
+Loop 81
+Current Time : 2026-06-29 08:20:03
+Window Start : 2026-06-29 08:10:03
+Window expiry (2026-06-29 08:10:03)
+  Expired premises      : 125
+  Expired justifications: 741
+  Lost support          : 149
+Added 95 triples from 19 events.
+Current IN-set size       : 2609
+Input facts               : 1947
+Inferred facts            : 1442
+Current justification size: 853
+
+=== Rule frequency (cumulative totals) ===
+                   rule  calls  fires  derivations  new_triples
+ transit-active-vehicle      3      3         1803           12
+transit-affected-by-jam      3      3           92            0
+
+======================================================================
+Loop 82
+Current Time : 2026-06-29 08:21:03
+Window Start : 2026-06-29 08:11:03
+Window expiry (2026-06-29 08:11:03)
+  Expired premises      : 135
+  Expired justifications: 754
+  Lost support          : 151
+Added 90 triples from 18 events.
+Current IN-set size       : 2576
+Input facts               : 1902
+Inferred facts            : 1449
+Current justification size: 855
+
+=== Rule frequency (cumulative totals) ===
+                   rule  calls  fires  derivations  new_triples
+ transit-active-vehicle      2      2         1168           12
+transit-affected-by-jam      2      2           57            1
+
+======================================================================
+Loop 83
+Current Time : 2026-06-29 08:22:03
+Window Start : 2026-06-29 08:12:03
+Window expiry (2026-06-29 08:12:03)
+  Expired premises      : 125
+  Expired justifications: 751
+  Lost support          : 154
+Added 95 triples from 19 events.
+Current IN-set size       : 2525
+Input facts               : 1872
+Inferred facts            : 1452
+Current justification size: 850
+
+=== Rule frequency (cumulative totals) ===
+                   rule  calls  fires  derivations  new_triples
+ transit-active-vehicle      2      2         1114            7
+transit-affected-by-jam      2      2           54            1
+
+======================================================================
+Loop 84
+Current Time : 2026-06-29 08:23:03
+Window Start : 2026-06-29 08:13:03
+Window expiry (2026-06-29 08:13:03)
+  Expired premises      : 115
+  Expired justifications: 759
+  Lost support          : 144
+Added 75 triples from 15 events.
+Current IN-set size       : 2469
+Input facts               : 1832
+Inferred facts            : 1457
+Current justification size: 836
+
+=== Rule frequency (cumulative totals) ===
+                   rule  calls  fires  derivations  new_triples
+ transit-active-vehicle      2      2         1082            9
+transit-affected-by-jam      2      2           58            0
+
+======================================================================
+Loop 85
+Current Time : 2026-06-29 08:24:03
+Window Start : 2026-06-29 08:14:03
+Window expiry (2026-06-29 08:14:03)
+  Expired premises      : 115
+  Expired justifications: 767
+  Lost support          : 141
+Added 60 triples from 12 events.
+Current IN-set size       : 2394
+Input facts               : 1777
+Inferred facts            : 1459
+Current justification size: 819
+
+=== Rule frequency (cumulative totals) ===
+                   rule  calls  fires  derivations  new_triples
+ transit-active-vehicle      2      2         1004            4
+transit-affected-by-jam      2      2           60            1
+
+======================================================================
+Loop 86
+Current Time : 2026-06-29 08:25:03
+Window Start : 2026-06-29 08:15:03
+Window expiry (2026-06-29 08:15:03)
+  Expired premises      : 110
+  Expired justifications: 737
+  Lost support          : 128
+Added 65 triples from 13 events.
+Current IN-set size       : 2345
+Input facts               : 1732
+Inferred facts            : 1466
+Current justification size: 795
+
+=== Rule frequency (cumulative totals) ===
+                   rule  calls  fires  derivations  new_triples
+ transit-active-vehicle      3      3         1479           10
+transit-affected-by-jam      3      3           74            0
+
+======================================================================
+Loop 87
+Current Time : 2026-06-29 08:26:03
+Window Start : 2026-06-29 08:16:03
+Window expiry (2026-06-29 08:16:03)
+  Expired premises      : 130
+  Expired justifications: 667
+  Lost support          : 136
+Added 45 triples from 9 events.
+Current IN-set size       : 2262
+Input facts               : 1647
+Inferred facts            : 1470
+Current justification size: 780
+
+=== Rule frequency (cumulative totals) ===
+                   rule  calls  fires  derivations  new_triples
+ transit-active-vehicle      3      3         1404            7
+transit-affected-by-jam      3      3           68            0
+
+======================================================================
+Loop 88
+Current Time : 2026-06-29 08:27:03
+Window Start : 2026-06-29 08:17:03
+Window expiry (2026-06-29 08:17:03)
+  Expired premises      : 65
+  Expired justifications: 627
+  Lost support          : 65
+Added 85 triples from 17 events.
+Current IN-set size       : 2290
+Input facts               : 1667
+Inferred facts            : 1473
+Current justification size: 767
+
+=== Rule frequency (cumulative totals) ===
+                   rule  calls  fires  derivations  new_triples
+ transit-active-vehicle      2      2          970            5
+transit-affected-by-jam      2      2           42            0
+
+======================================================================
+Loop 89
+Current Time : 2026-06-29 08:28:03
+Window Start : 2026-06-29 08:18:03
+Window expiry (2026-06-29 08:18:03)
+  Expired premises      : 125
+  Expired justifications: 651
+  Lost support          : 156
+Added 80 triples from 16 events.
+Current IN-set size       : 2216
+Input facts               : 1622
+Inferred facts            : 1474
+Current justification size: 748
+
+=== Rule frequency (cumulative totals) ===
+                   rule  calls  fires  derivations  new_triples
+ transit-active-vehicle      2      2          910            2
+transit-affected-by-jam      2      2           16            0
+
+======================================================================
+Loop 90
+Current Time : 2026-06-29 08:29:03
+Window Start : 2026-06-29 08:19:03
+Window expiry (2026-06-29 08:19:03)
+  Expired premises      : 125
+  Expired justifications: 663
+  Lost support          : 159
+Added 70 triples from 14 events.
+Current IN-set size       : 2136
+Input facts               : 1567
+Inferred facts            : 1478
+Current justification size: 745
+
+=== Rule frequency (cumulative totals) ===
+                   rule  calls  fires  derivations  new_triples
+ transit-active-vehicle      2      2          818           10
+transit-affected-by-jam      2      2           16            0
+
+======================================================================
+Loop 91
+Current Time : 2026-06-29 08:30:03
+Window Start : 2026-06-29 08:20:03
+Window expiry (2026-06-29 08:20:03)
+  Expired premises      : 75
+  Expired justifications: 656
+  Lost support          : 89
+Added 45 triples from 9 events.
+Current IN-set size       : 2105
+Input facts               : 1537
+Inferred facts            : 1482
+Current justification size: 732
+
+=== Rule frequency (cumulative totals) ===
+                   rule  calls  fires  derivations  new_triples
+ transit-active-vehicle      3      3         1173            7
+transit-affected-by-jam      3      3           32            1
+
+======================================================================
+Loop 92
+Current Time : 2026-06-29 08:31:03
+Window Start : 2026-06-29 08:21:03
+Window expiry (2026-06-29 08:21:03)
+  Expired premises      : 95
+  Expired justifications: 631
+  Lost support          : 112
+No new events.
+Current IN-set size       : 1993
+Input facts               : 1442
+Inferred facts            : 1482
+Current justification size: 719
+
+=== Rule frequency (cumulative totals) ===
+(No rules recorded.)
+
+======================================================================
+Loop 93
+Current Time : 2026-06-29 08:32:03
+Window Start : 2026-06-29 08:22:03
+Window expiry (2026-06-29 08:22:03)
+  Expired premises      : 90
+  Expired justifications: 612
+  Lost support          : 114
+No new events.
+Current IN-set size       : 1879
+Input facts               : 1352
+Inferred facts            : 1482
+Current justification size: 695
+
+=== Rule frequency (cumulative totals) ===
+(No rules recorded.)
+
+======================================================================
+Loop 94
+Current Time : 2026-06-29 08:33:03
+Window Start : 2026-06-29 08:23:03
+Window expiry (2026-06-29 08:23:03)
+  Expired premises      : 95
+  Expired justifications: 584
+  Lost support          : 103
+No new events.
+Current IN-set size       : 1776
+Input facts               : 1257
+Inferred facts            : 1482
+Current justification size: 679
+
+=== Rule frequency (cumulative totals) ===
+(No rules recorded.)
+
+======================================================================
+Loop 95
+Current Time : 2026-06-29 08:34:03
+Window Start : 2026-06-29 08:24:03
+Window expiry (2026-06-29 08:24:03)
+  Expired premises      : 75
+  Expired justifications: 569
+  Lost support          : 91
+No new events.
+Current IN-set size       : 1685
+Input facts               : 1182
+Inferred facts            : 1482
+Current justification size: 660
+
+=== Rule frequency (cumulative totals) ===
+(No rules recorded.)
+
+======================================================================
+Loop 96
+Current Time : 2026-06-29 08:35:03
+Window Start : 2026-06-29 08:25:03
+Window expiry (2026-06-29 08:25:03)
+  Expired premises      : 60
+  Expired justifications: 531
+  Lost support          : 69
+No new events.
+Current IN-set size       : 1616
+Input facts               : 1122
+Inferred facts            : 1482
+Current justification size: 650
+
+=== Rule frequency (cumulative totals) ===
+(No rules recorded.)
+
+======================================================================
+Loop 97
+Current Time : 2026-06-29 08:36:03
+Window Start : 2026-06-29 08:26:03
+Window expiry (2026-06-29 08:26:03)
+  Expired premises      : 65
+  Expired justifications: 517
+  Lost support          : 92
+No new events.
+Current IN-set size       : 1524
+Input facts               : 1057
+Inferred facts            : 1482
+Current justification size: 644
+
+=== Rule frequency (cumulative totals) ===
+(No rules recorded.)
+
+======================================================================
+Loop 98
+Current Time : 2026-06-29 08:37:03
+Window Start : 2026-06-29 08:27:03
+Window expiry (2026-06-29 08:27:03)
+  Expired premises      : 45
+  Expired justifications: 490
+  Lost support          : 66
+No new events.
+Current IN-set size       : 1458
+Input facts               : 1012
+Inferred facts            : 1482
+Current justification size: 644
+
+=== Rule frequency (cumulative totals) ===
+(No rules recorded.)
+
+======================================================================
+Loop 99
+Current Time : 2026-06-29 08:38:03
+Window Start : 2026-06-29 08:28:03
+Window expiry (2026-06-29 08:28:03)
+  Expired premises      : 85
+  Expired justifications: 505
+  Lost support          : 115
+No new events.
+Current IN-set size       : 1343
+Input facts               : 927
+Inferred facts            : 1482
+Current justification size: 616
+
+=== Rule frequency (cumulative totals) ===
+(No rules recorded.)
+
+======================================================================
+Loop 100
+Current Time : 2026-06-29 08:39:03
+Window Start : 2026-06-29 08:29:03
+Window expiry (2026-06-29 08:29:03)
+  Expired premises      : 80
+  Expired justifications: 462
+  Lost support          : 110
+No new events.
+Current IN-set size       : 1233
+Input facts               : 847
+Inferred facts            : 1482
+Current justification size: 582
+
+=== Rule frequency (cumulative totals) ===
+(No rules recorded.)
+
+======================================================================
+Loop 101
+Current Time : 2026-06-29 08:40:03
+Window Start : 2026-06-29 08:30:03
+Window expiry (2026-06-29 08:30:03)
+  Expired premises      : 70
+  Expired justifications: 416
+  Lost support          : 103
+No new events.
+Current IN-set size       : 1130
+Input facts               : 777
+Inferred facts            : 1482
+Current justification size: 568
+
+=== Rule frequency (cumulative totals) ===
+(No rules recorded.)
+=== Job finished at Wed Aug 19 17:14:19 BST 2026 ===
+==============================================================================
+Running epilogue script on ecsai04.
+
+Submit time  : 2026-08-19T17:13:47
+Start time   : 2026-08-19T17:13:48
+End time     : 2026-08-19T17:14:19
+Elapsed time : 00:00:31 (Timelimit=06:00:00)
+
+Job ID: 1403623
+Cluster: iridis_x
+User/Group: rkb1u25/fp
+State: COMPLETED (exit code 0)
+Nodes: 1
+Cores per node: 4
+CPU Utilized: 00:00:28
+CPU Efficiency: 22.58% of 00:02:04 core-walltime
+Job Wall-clock time: 00:00:31
+Memory Utilized: 181.38 MB
+Memory Efficiency: 0.55% of 32.00 GB (32.00 GB/node)
+
